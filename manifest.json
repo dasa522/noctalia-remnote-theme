@@ -1,0 +1,17 @@
+{
+  "manifestVersion": 1,
+  "id": "noctalia-theme",
+  "name": "Noctalia",
+  "author": "Noctalia",
+  "repoUrl": "https://github.com/dasa522/noctalia-remnote-theme",
+  "enableOnMobile": true,
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "theme": ["dark", "light"],
+  "description": "Auto-generated theme synced with your Noctalia color scheme. Changes whenever you update your wallpaper or palette.",
+  "requestNative": false,
+  "requiredScopes": []
+}
